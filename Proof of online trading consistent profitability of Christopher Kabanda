@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christopher Kabanda (Chris the Trading Machine) — Deriv Trading Results</title>
+  <meta name="description" content="Christopher Kabanda — Chris the Trading Machine from Easy Earnings Trading Academy (YouTube). Deriv CFD real account results (Oct 2025–present), Myfxbook BVIFSC link, separate demo account, read-only investor passwords, and YouTube livestream trade history." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Christopher Kabanda",
+    "alternateName": "Chris the Trading Machine",
+    "jobTitle": "Independent Trader & Educator",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Easy Earnings Trading Academy"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "ZW"
+    },
+    "telephone": "+263719512716",
+    "sameAs": [
+      "https://www.myfxbook.com/members/ChrisKabanda/bvifsc-regulated-commission-based-account/12001771",
+      "https://youtube.com/playlist?list=PLFrGcc3X2alCoYwZ48rVy8MjWCpsulGPR&si=Mn-uho-a-jF70QRe"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b101b;
+      --surface: #121a2b;
+      --surface-2: #182238;
+      --text: #eef2f7;
+      --muted: #a6b3c7;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+      --live: #ef4444;
+      --wa: #25d366;
+      --border: rgba(255, 255, 255, 0.11);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1020px; margin: 0 auto; padding: 28px 18px 60px; }
+    header {
+      background: linear-gradient(135deg, #13223b, #0e1626);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      margin-bottom: 22px;
+    }
+    .eyebrow { color: var(--accent); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; }
+    h1 { margin: 8px 0 6px; font-size: clamp(1.65rem, 3.2vw, 2.35rem); }
+    .nickname { color: #cbd5e1; font-size: 1.05rem; margin: 0 0 12px; }
+    h2 { margin: 0 0 14px; font-size: 1.28rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 20px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+    .live-btn, .wa-btn, .proof-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 11px 16px; border-radius: 10px; text-decoration: none; font-weight: 700;
+    }
+    .live-btn { background: #22121a; color: #fff; border: 1px solid rgba(239, 68, 68, 0.6); }
+    .live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--live); box-shadow: 0 0 0 5px rgba(239, 68, 68, 0.25); }
+    .wa-btn { background: rgba(37, 211, 102, 0.14); color: #dcfce7; border: 1px solid rgba(37, 211, 102, 0.55); }
+    .proof-btn { background: rgba(56, 189, 248, 0.14); color: #e0f2fe; border: 1px solid rgba(56, 189, 248, 0.5); }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 15px; }
+    .card h3 { margin: 0 0 6px; font-size: 1rem; color: var(--accent); }
+    .big { font-size: 1.3rem; font-weight: 700; color: var(--ok); }
+    .deposit-banner {
+      margin-top: 14px; padding: 12px 16px; border-radius: 10px;
+      background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #dcfce7; font-weight: 600;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); }
+    .table-wrap { overflow-x: auto; }
+    .demo-layout { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; align-items: start; }
+    @media (max-width: 780px) { .demo-layout { grid-template-columns: 1fr; } }
+    .shot-box { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; text-align: center; }
+    .shot-box img { width: 100%; max-width: 360px; border-radius: 8px; display: block; margin: 0 auto 10px; }
+    .warn { color: #fca5a5; font-weight: 700; margin: 0; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 5px; }
+    .note { color: var(--muted); font-size: 0.93rem; }
+    .thumbs { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 12px; }
+    .thumbs img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+    footer { background: #101726; border: 1px solid var(--border); border-radius: 14px; padding: 22px; color: var(--muted); }
+    footer h2 { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="eyebrow">Easy Earnings Trading Academy • YouTube Channel</div>
+      <h1>Christopher Kabanda</h1>
+      <p class="nickname">aka <strong>“Chris the Trading Machine”</strong> — Deriv Broker Trading Index</p>
+      <p>Independent trader publishing real CFD results (October 2025 to present), separate demo records, read-only investor passwords, verified Myfxbook tracking, and YouTube livestream trade history.</p>
+
+      <div class="actions">
+        <a class="live-btn" href="https://youtube.com/playlist?list=PLFrGcc3X2alCoYwZ48rVy8MjWCpsulGPR&si=Mn-uho-a-jF70QRe" target="_blank" rel="noopener">
+          <span class="live-dot" aria-hidden="true"></span>
+          LIVESTREAMS: Trade History Playlist
+        </a>
+        <a class="proof-btn" href="https://www.myfxbook.com/members/ChrisKabanda/bvifsc-regulated-commission-based-account/12001771" target="_blank" rel="noopener">
+          Myfxbook: BVIFSC Real Account
+        </a>
+        <a class="wa-btn" href="https://wa.me/263719512716" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+          WhatsApp: +263719512716
+        </a>
+      </div>
+    </header>
+
+    <section id="real-results">
+      <h2>Real Account Results (October 2025 – Present, Deriv CFDs)</h2>
+      <p class="note">Logged 22/Dec/26 (~1:1 RR for CFDs). Primary real metrics below reflect October 2025 to present, alongside your extended windows and Deriv-Server-02 sheet summary.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Real: Oct 2025 – Present</h3>
+          <div class="big">80% Win Rate • 3.21 PF</div>
+          <p>8 wins : 2 losses (10 trades) on CFDs. <strong>$10.84 profit</strong> on ~$25 (~1 year and 3 months).</p>
+        </div>
+        <div class="card">
+          <h3>Real: Jul 2025 – Present</h3>
+          <div class="big">69% Win Rate</div>
+          <p>9 wins : 4 losses (13 trades) on CFDs. <strong>$6.02 profit</strong> on ~$30 (~1 year and 5 months).</p>
+        </div>
+        <div class="card">
+          <h3>Real: May 2025 – Present</h3>
+          <div class="big">66% Win Rate</div>
+          <p>18 wins : 9 losses (27 trades) on CFDs. <strong>$7.29 profit</strong> on ~$15 (~1 year and 7 months).</p>
+        </div>
+      </div>
+
+      <div class="deposit-banner">I will deposit more capital soon.</div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Sheet Metric (80379164, 1:1000)</th><th>Value</th><th>Sheet Metric (2025.10.01–2026.10.09)</th><th>Value</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Total Net Profit</td><td>10.83</td><td>Gross Profit / Gross Loss</td><td>15.74 / -4.91</td></tr>
+            <tr><td>Profit Factor / Recovery Factor</td><td>3.21 / 3.75</td><td>Expected Payoff / Sharpe Ratio</td><td>1.08 / 0.65</td></tr>
+            <tr><td>Balance Drawdown Maximal</td><td>2.89 (14.03%)</td><td>Long / Short Win %</td><td>66.67% / 100.00%</td></tr>
+            <tr><td>Largest Profit / Loss Trade</td><td>3.54 / -2.76</td><td>Max Consecutive Wins / Losses</td><td>5 (10.71) / 1 (-2.76)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="demo-results">
+      <h2>Demo Account Results (Labeled Separately)</h2>
+      <div class="demo-layout">
+        <div>
+          <p><strong>Account Type:</strong> Demo Practice Account (<code>Deriv-Demo</code>, Login <code>26928700</code>)</p>
+          <ul>
+            <li><strong>Profit:</strong> 360.05</li>
+            <li><strong>Deposit:</strong> 0.00</li>
+            <li><strong>Swap:</strong> 0.00</li>
+            <li><strong>Commission:</strong> -23.93</li>
+            <li><strong>Balance:</strong> 336.12 (Quotes readout: 9972.52)</li>
+          </ul>
+          <p class="note">Includes Volatility 10 (1s), Volatility 100 (1s), Volatility 25, and Volatility 75 (1s) / Volatility 75 entries.</p>
+        </div>
+        <div class="shot-box">
+          <img src="assets/demo-mt5.jpg" alt="MT5 mobile screenshot of Christopher Kabanda demo trading account" />
+          <p class="warn">I had traded too big for my small real account.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="investor-passwords">
+      <h2>Read-Only Investor Passwords (All 3 Accounts)</h2>
+      <p class="note">Shared investor password for real accounts: <code>Forbidden25@</code> (shared because videos and screenshots can be faked with AI). Use the MT5 web terminal in a browser to view up to 5 months instead of 3 on mobile.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Account</th><th>Server</th><th>Login ID</th><th>Investor Password</th><th>Access</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Deriv (V) Ltd (Real)</td>
+              <td><code>DerivVU-Server</code></td>
+              <td><code>21774440</code></td>
+              <td><code>Forbidden25@</code></td>
+              <td><a href="https://mt5-real01-web-vu.deriv.com/terminal/settings/main" target="_blank" rel="noopener">MT5 VU Web</a></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Deriv (BVI) Ltd (Real)</td>
+              <td><code>DerivBVI-Server-02</code></td>
+              <td><code>80379164</code></td>
+              <td><code>Forbidden25@</code></td>
+              <td><a href="https://mt5-real02-web-bvi.deriv.com/terminal?server=DerivBVI-Server-02" target="_blank" rel="noopener">MT5 BVI Web</a></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Deriv.com Limited (Demo)</td>
+              <td><code>Deriv-Demo</code></td>
+              <td><code>26928700</code></td>
+              <td><code>Investor25@</code></td>
+              <td>MT5 Demo Terminal</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="livestreams">
+      <h2>YouTube Livestreams &amp; Older Trade Histories</h2>
+      <p>
+        <a class="live-btn" href="https://youtube.com/playlist?list=PLFrGcc3X2alCoYwZ48rVy8MjWCpsulGPR&si=Mn-uho-a-jF70QRe" target="_blank" rel="noopener">
+          <span class="live-dot" aria-hidden="true"></span>
+          LIVESTREAM PLAYLIST: Trade History
+        </a>
+      </p>
+      <p>My YouTube channel (<strong>Easy Earnings Trading Academy</strong>) also has older trade histories, including those of <strong>Binary options</strong>.</p>
+    </section>
+
+    <section id="notes-and-photos">
+      <h2>Strategy Notes &amp; Photo Records</h2>
+      <ul>
+        <li><strong>Current Market Focus:</strong> Currently trading synthetic indices on CFDs, while backtesting financial instruments and placing trades on them next month onward.</li>
+        <li><strong>Confirmations:</strong> Introduced a new confirmation in July onward, applied it across many timeframes from October onward, and added another confirmation at the beginning of 2026.</li>
+        <li><strong>Transfers &amp; Brokers:</strong> Deposits and withdrawals on MT5 CFD accounts may not look straightforward because funds regularly move between regulated MT5 accounts and unregulated DTrader for Binary options. Planning to use brokers with longer history next year onward while keeping Deriv synthetic index advantages for now.</li>
+        <li><strong>Mobile MT5 Tip:</strong> Install MetaTrader 5 (not MT4) if using the app, noting Deriv apps typically show the past 3 months.</li>
+      </ul>
+      <div class="thumbs">
+        <img src="assets/real-sheet-history.jpg" alt="Deriv account 80379164 trade history sheet" />
+        <img src="assets/real-sheet-stats.jpg" alt="Deriv account 80379164 results summary sheet" />
+        <img src="assets/winrate-ranks.jpg" alt="Trading Win Rate Ranks reference screenshot" />
+        <img src="assets/profit-factor-ranks.jpg" alt="Profit Factor Ranks reference screenshot" />
+      </div>
+    </section>
+
+    <footer>
+      <h2>Government required disclaimer :</h2>
+      <p>I'm not a financial advisor. This content is not financial advice but my opinion, experience and observations on the markets. Past performance is not guarantee future performance.</p>
+      <p>Forex, CFDs, binary options and futures are high risk types of investments and are not suitable for all types of investors. You may be at risk of losing all your trading capital, or more with brokers/accounts without negative balance protection or in some cases with margin calls.</p>
+    </footer>
+  </main>
+</body>
+</html>
