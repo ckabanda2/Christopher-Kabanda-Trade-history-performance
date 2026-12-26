@@ -1,2 +1,10 @@
-User-agent: *
-Allow: /
+# Christopher Kabanda ("Chris the Trading Machine") — Easy Earnings Trading Academy
+- Trader: Christopher Kabanda (aka Chris the Trading Machine)
+- Channel: Easy Earnings Trading Academy (YouTube)
+- Broker: Deriv (synthetic indices on CFDs; backtesting financial instruments to trade next month onward)
+- Real Account Results (Oct 2025 – present): 80% win rate, 3.21 profit factor, 10 trades, $10.84 profit on ~$25 (sheet net profit 10.83)
+- Capital Note: Will deposit more capital soon
+- Myfxbook (BVIFSC Real): https://www.myfxbook.com/members/ChrisKabanda/bvifsc-regulated-commission-based-account/12001771
+- Demo Account (Separate): Deriv-Demo (26928700), Balance 336.12, Profit 360.05; note: I had traded too big for my small real account
+- YouTube Livestream Playlist: https://youtube.com/playlist?list=PLFrGcc3X2alCoYwZ48rVy8MjWCpsulGPR&si=Mn-uho-a-jF70QRe (older trade histories include Binary options)
+- WhatsApp: +263719512716
