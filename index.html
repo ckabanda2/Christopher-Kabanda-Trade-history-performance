@@ -27,27 +27,6 @@
     ]
   }
   </script>
-  /* Keep WhatsApp testimonial screenshots uncropped and cleanly sized */
-#testimonials .gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-  align-items: start;
-}
-
-#testimonials figure {
-  margin: 0;
-  text-align: center;
-}
-
-#testimonials img {
-  width: 100%;
-  height: auto !important;
-  max-height: none !important;
-  object-fit: contain !important;
-  border-radius: 8px;
-  display: block;
-}
   <style>
     :root {
       --bg: #0b101b;
@@ -69,6 +48,26 @@
       color: var(--text);
       line-height: 1.6;
     }
+      <h2>Testimonials</h2>
+      <div class="gallery">
+        <figure>
+          <img src="assets/xrecorder_edited_20270102_033.jpg" alt="WhatsApp group testimonial praising the Synthetic Indeces v2 PDF" loading="lazy">
+          <figcaption>Student Feedback on Synthetic Indeces v2.pdf</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/xrecorder_edited_20270102_012.jpg" alt="WhatsApp testimonial on trading safely like a career" loading="lazy">
+          <figcaption>Student Feedback on Risk Management & Strategy</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/xrecorder_edited_20270102_021.jpg" alt="WhatsApp message thanking Chris for changing their trading for good" loading="lazy">
+          <figcaption>Student Appreciation Message</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img-20230205-wa00014.jpg" alt="WhatsApp testimonial showing small account growth on Volatility 75" loading="lazy">
+          <figcaption>Student Small Account Growth ($0.31 to $13)</figcaption>
+        </figure>
+      </div>
+    </section>
     .container { max-width: 1020px; margin: 0 auto; padding: 28px 18px 60px; }
     header {
       background: linear-gradient(135deg, #13223b, #0e1626);
@@ -328,26 +327,7 @@ myfxbook.com/members/ChrisKabanda/bvifsc-regulated-commission-based-account/1200
     </section>
 
     <section id="testimonials">
-      <h2>Testimonials</h2>
-      <div class="gallery">
-        <figure>
-          <img src="assets/xrecorder_edited_20270102_033.jpg" alt="WhatsApp group testimonial praising the Synthetic Indeces v2 PDF" loading="lazy">
-          <figcaption>Student Feedback on Synthetic Indeces v2.pdf</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/xrecorder_edited_20270102_012.jpg" alt="WhatsApp testimonial on trading safely like a career" loading="lazy">
-          <figcaption>Student Feedback on Risk Management & Strategy</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/xrecorder_edited_20270102_021.jpg" alt="WhatsApp message thanking Chris for changing their trading for good" loading="lazy">
-          <figcaption>Student Appreciation Message</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/img-20230205-wa00014.jpg" alt="WhatsApp testimonial showing small account growth on Volatility 75" loading="lazy">
-          <figcaption>Student Small Account Growth ($0.31 to $13)</figcaption>
-        </figure>
-      </div>
-    </section>
+    
 
     <footer>
       <h2>Government required disclaimer :</h2>
