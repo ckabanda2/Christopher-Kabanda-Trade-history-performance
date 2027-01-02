@@ -27,6 +27,27 @@
     ]
   }
   </script>
+  /* Keep WhatsApp testimonial screenshots uncropped and cleanly sized */
+#testimonials .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+#testimonials figure {
+  margin: 0;
+  text-align: center;
+}
+
+#testimonials img {
+  width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  border-radius: 8px;
+  display: block;
+}
   <style>
     :root {
       --bg: #0b101b;
