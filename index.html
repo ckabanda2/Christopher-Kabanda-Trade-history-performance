@@ -120,6 +120,27 @@
     .thumbs img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
     footer { background: #101726; border: 1px solid var(--border); border-radius: 14px; padding: 22px; color: var(--muted); }
     footer h2 { color: var(--text); }
+    /* Keep WhatsApp testimonial screenshots uncropped and cleanly sized */
+#testimonials .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+#testimonials figure {
+  margin: 0;
+  text-align: center;
+}
+
+#testimonials img {
+  width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  border-radius: 8px;
+  display: block;
+}
   </style>
 </head>
 <body>
